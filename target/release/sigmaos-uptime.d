@@ -1,0 +1,1 @@
+/home/aaryansinghchauhan/sigmaos-work/SigmaOS-uptime/target/release/sigmaos-uptime: /home/aaryansinghchauhan/sigmaos-work/SigmaOS-uptime/src/lib.rs /home/aaryansinghchauhan/sigmaos-work/SigmaOS-uptime/src/main.rs
