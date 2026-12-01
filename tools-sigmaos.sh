@@ -9,7 +9,7 @@ case "${1:-help}" in
   build)   cargo build ;;
   sync)    git pull && git push ;;
   deps)    cargo tree ;;
-  peers)   echo "SigmaOS-thermal-manager SigmaOS-process-manager SigmaOS-audit-log" ;;
+  peers)   echo "SigmaOS-thermal-manager SigmaOS-process-manager SigmaOS-audit-log SigmaOS-psutil" ;;
   link)    echo "https://github.com/AaryanSinghChauhan09/SigmaOS-uptime" ;;
   status)  cargo status 2>/dev/null || echo "buildable" ;;
   check)   cargo clippy && cargo fmt --check ;;
