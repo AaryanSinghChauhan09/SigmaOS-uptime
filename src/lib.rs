@@ -38,7 +38,10 @@ impl UptimeInfo {
         let seconds = self.seconds % 60;
 
         if days > 0 {
-            format!("{} days, {} hours, {} minutes, {} seconds", days, hours, minutes, seconds)
+            format!(
+                "{} days, {} hours, {} minutes, {} seconds",
+                days, hours, minutes, seconds
+            )
         } else if hours > 0 {
             format!("{} hours, {} minutes, {} seconds", hours, minutes, seconds)
         } else if minutes > 0 {
@@ -49,7 +52,11 @@ impl UptimeInfo {
     }
 
     pub fn status_line(&self) -> String {
-        format!("uptime: {} (booted: {})", self.human_readable(), self.boot_time.format("%Y-%m-%d %H:%M:%S UTC"))
+        format!(
+            "uptime: {} (booted: {})",
+            self.human_readable(),
+            self.boot_time.format("%Y-%m-%d %H:%M:%S UTC")
+        )
     }
 }
 
@@ -60,7 +67,7 @@ mod tests {
     #[test]
     fn test_from_proc() {
         let info = UptimeInfo::from_proc();
-        assert!(info.seconds > 0 || info.seconds == 0);
+        assert!(info.seconds < 31_536_000 * 100);
     }
 
     #[test]

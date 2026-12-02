@@ -21,11 +21,14 @@ fn main() {
 
     match args.first().map(|s| s.as_str()) {
         Some("--json") => {
-            println!("{}", serde_json::json!({
-                "seconds": info.seconds,
-                "boot_time": info.boot_time.to_rfc3339(),
-                "human_readable": info.human_readable()
-            }));
+            println!(
+                "{}",
+                serde_json::json!({
+                    "seconds": info.seconds,
+                    "boot_time": info.boot_time.to_rfc3339(),
+                    "human_readable": info.human_readable()
+                })
+            );
         }
         Some("--seconds") => {
             println!("{}", info.seconds);
