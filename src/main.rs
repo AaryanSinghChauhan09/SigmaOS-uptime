@@ -3,19 +3,24 @@
 
 use sigmaos_uptime::UptimeInfo;
 use std::env;
-use std::process::exit;
+use std::process::ExitCode;
+
+const USAGE: &str = "sigmaos-uptime — SigmaOS system uptime monitoring tool\n\n\
+     Usage:\n  \
+       sigmaos-uptime [--seconds|--json]\n  \
+       sigmaos-uptime --help";
 
 fn usage() -> ! {
-    eprintln!("sigmaos-uptime — SigmaOS system uptime monitoring tool");
-    eprintln!();
-    eprintln!("Usage:");
-    eprintln!("  sigmaos-uptime          Show uptime in human-readable format");
-    eprintln!("  sigmaos-uptime --json   Show uptime in JSON format");
-    eprintln!("  sigmaos-uptime --seconds Show uptime in seconds");
-    exit(2);
+    eprintln!("{USAGE}");
+    std::process::exit(2);
 }
 
-fn main() {
+fn help() -> ! {
+    println!("{USAGE}");
+    std::process::exit(0);
+}
+
+fn main() -> ExitCode {
     let args: Vec<String> = env::args().skip(1).collect();
     let info = UptimeInfo::from_proc();
 
@@ -33,9 +38,9 @@ fn main() {
         Some("--seconds") => {
             println!("{}", info.seconds);
         }
-        Some("-h") | Some("--help") | None => {
-            println!("{}", info.human_readable());
-        }
+        Some("-h") | Some("--help") => help(),
+        None => println!("{}", info.human_readable()),
         _ => usage(),
     }
+    ExitCode::SUCCESS
 }
