@@ -1,6 +1,6 @@
 ---
 name: sigmaos-uptime-maintenance
-description: Maintain SigmaOS-uptime (system): SigmaOS system uptime monitoring tool with human-readable and JSON output
+description: "Maintain SigmaOS-uptime (system): SigmaOS system uptime monitoring tool with human-readable and JSON output"
 ---
 
 # SigmaOS-uptime Maintenance & Parity Skill
