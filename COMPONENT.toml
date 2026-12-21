@@ -5,3 +5,6 @@ engine = "uptime_monitoring"
 language = "Rust"
 stability = "stable"
 description = "SigmaOS system uptime monitoring tool with human-readable and JSON output"
+
+[maturity]
+status = "implemented"
