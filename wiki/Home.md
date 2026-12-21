@@ -4,7 +4,7 @@ SigmaOS system uptime monitoring tool with human-readable and JSON output
 
 ## Overview
 
-`SigmaOS-uptime` is a SigmaOS component repository. It follows the fleet-wide
+`SigmaOS-uptime` — SigmaOS system uptime monitoring tool with human-readable and JSON output. It follows the fleet-wide
 engineering principles: single responsibility, fail-fast errors, secure
 defaults, AAA-tested code, and SigmaOS identity only.
 
