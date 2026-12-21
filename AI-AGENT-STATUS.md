@@ -8,7 +8,7 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 
 - **Component:** SigmaOS-uptime
 - **Description:** SigmaOS system uptime monitoring tool with human-readable and JSON output
-- **Implementation:** Rust crate — 2 source file(s), ~132 LOC
+- **Implementation:** Rust — 2 source file(s), ~132 LOC + 1 shell script(s), ~77 LOC
 - **Language:** Rust · **Maturity:** unknown
 - **Tests:** no `tests/` dir · **CI workflows:** 1
 - **Last commit:** docs: sync AGENTS.md skills and add missing wiki Home.md (2026-12-20)
