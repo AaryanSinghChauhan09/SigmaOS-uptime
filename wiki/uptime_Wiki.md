@@ -6,7 +6,7 @@ SigmaOS system uptime monitoring tool with human-readable and JSON output
 
 SigmaOS-uptime is a SigmaOS component. **Language:** Rust · **Stability:** stable · **Category:** system
 
-**Provides:** (none declared)
+**Provides:** `sigmaos-uptime`
 
 **Depends on:** (none)
 
