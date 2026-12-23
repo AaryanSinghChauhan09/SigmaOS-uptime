@@ -11,4 +11,4 @@ provides = ["sigmaos-uptime"]
 depends_on = []
 
 [maturity]
-status = "implemented"
+status = "Implemented"
