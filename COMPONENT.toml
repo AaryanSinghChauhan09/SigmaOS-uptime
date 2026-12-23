@@ -2,7 +2,7 @@
 name = "uptime"
 category = "system"
 engine = "uptime_monitoring"
-language = "Rust"
+language = "rust"
 stability = "stable"
 description = "SigmaOS system uptime monitoring tool with human-readable and JSON output"
 
