@@ -20,7 +20,7 @@ Use this skill whenever modifying `SigmaOS-uptime` code, tests, manifests, or do
 | **Language** | Rust |
 | **License** | GPL-3.0-or-later |
 | **Tier** | Not declared in COMPONENT.toml |
-| **Provides** | None declared |
+| **Provides** | "sigmaos-uptime" |
 | **Depends on** | None declared |
 
 ## 2. Current Status
