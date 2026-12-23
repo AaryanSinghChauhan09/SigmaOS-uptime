@@ -5,6 +5,7 @@ engine = "uptime_monitoring"
 language = "rust"
 stability = "stable"
 description = "SigmaOS system uptime monitoring tool with human-readable and JSON output"
+license = "GPL-3.0-or-later"
 
 [contract]
 provides = ["sigmaos-uptime"]
