@@ -1,5 +1,5 @@
 [component]
-name = "uptime"
+name = "SigmaOS-uptime"
 category = "system"
 engine = "uptime_monitoring"
 language = "rust"
