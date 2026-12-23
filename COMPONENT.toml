@@ -1,6 +1,6 @@
 [component]
 name = "SigmaOS-uptime"
-category = "system"
+category = "System Utilities"
 engine = "uptime_monitoring"
 language = "rust"
 stability = "stable"
